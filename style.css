@@ -172,6 +172,21 @@ body {
     transform: translateY(-2px);
 }
 
+.pdf-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.pdf-buttons .btn {
+    flex: 1;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
 
 /* Page Header */
 
@@ -235,7 +250,8 @@ body {
 
 .quiz-section,
 .exam-section,
-.laboratory-section {
+.activity-section,
+.project-section {
     padding: 20px 20px 90px;
 }
 
@@ -321,6 +337,40 @@ body {
     color: var(--navy);
 }
 
+/* Project Section */
+.project-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.project-card-body {
+    padding: 30px;
+}
+
+.project-card h2 {
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.project-card h3 {
+    color: var(--navy);
+    font-size: 1.2rem;
+    margin: 30px 0 15px;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.project-links {
+    margin-top: 25px;
+}
 
 /* Status */
 
