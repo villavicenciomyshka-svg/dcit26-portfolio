@@ -362,8 +362,10 @@ body {
 
 .project-image {
     width: 100%;
+    max-width: 420px;
     height: auto;
     display: block;
+    margin: 0 auto;
     border-radius: 10px;
     border: 1px solid var(--border);
 }
@@ -372,6 +374,56 @@ body {
     margin-top: 25px;
 }
 
+.project-preview {
+    max-width: 750px;
+    margin: 25px auto 35px;
+}
+
+.project-preview .project-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.document-carousel {
+    max-width: 650px;
+    margin: 20px auto 40px;
+    padding: 15px 45px;
+    background-color: #EEF2F7;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.document-image {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+.document-carousel .carousel-control-prev,
+.document-carousel .carousel-control-next {
+    width: 45px;
+}
+
+.document-carousel .carousel-control-prev-icon,
+.document-carousel .carousel-control-next-icon {
+    background-color: var(--navy);
+    border-radius: 50%;
+    padding: 15px;
+}
+
+@media (max-width: 576px) {
+    .document-carousel {
+        padding: 10px 35px;
+    }
+
+    .document-image {
+        height: 320px;
+    }
+}
 /* Status */
 
 .status {
